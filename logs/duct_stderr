@@ -1,0 +1,42 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:50:54,449 [    INFO] Validating 10 files
+2026-12-22 14:51:03,511 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:03,647 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:03,652 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:03,999 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:04,035 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:04,257 [    INFO] [1/10] sub-20-YAaLR/sub-20-YAaLR_ophys.nwb: 1 issue
+2026-12-22 14:51:04,516 [    INFO] [2/10] sub-38-YAaDV/sub-38-YAaDV_ophys.nwb: 1 issue
+2026-12-22 14:51:04,560 [    INFO] [3/10] sub-62-YAaLR/sub-62-YAaLR_ophys.nwb: 1 issue
+2026-12-22 14:51:04,629 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:04,632 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:04,885 [    INFO] [4/10] sub-64-YAaDV/sub-64-YAaDV_ophys.nwb: 1 issue
+2026-12-22 14:51:04,944 [    INFO] [5/10] sub-70-YAaLR/sub-70-YAaLR_ophys.nwb: 1 issue
+2026-12-22 14:51:05,198 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:51:05,237 [    INFO] [6/10] sub-56-YAaDV/sub-56-YAaDV_ophys.nwb: 1 issue
+2026-12-22 14:51:05,274 [    INFO] [7/10] sub-7-YAaLR/sub-7-YAaLR_ophys.nwb: 1 issue
+2026-12-22 14:51:05,688 [    INFO] [8/10] sub-76-YAaDV/sub-76-YAaDV_ophys.nwb: 1 issue
+2026-12-22 14:51:06,336 [    INFO] [9/10] sub-11-YAaLR/sub-11-YAaLR_ophys.nwb: 1 issue
+2026-12-22 14:51:06,658 [    INFO] [10/10] sub-55-YAaDV/sub-55-YAaDV_ophys.nwb: 1 issue
+2026-12-22 14:51:08,020 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 20
+By severity:
+  WARNING: 10
+  INFO: 10
+By validator:
+  dandi: 10
+  nwbinspector: 10
+By standard:
+  DANDI-LAYOUT: 10
+  N/A: 10
+2026-12-22 14:51:08,021 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.50.52Z-3799.log
+2026-12-22 14:51:08,618 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.51.08Z-7841.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
